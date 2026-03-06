@@ -1,0 +1,18 @@
+[package]
+name = "g3-config"
+version = "0.1.0"
+edition = "2021"
+description = "Configuration management for G3 AI coding agent"
+
+[dependencies]
+config = "0.14"
+serde = { version = "1", features = ["derive"] }
+anyhow = "1"
+thiserror = "2"
+toml = "0.8"
+shellexpand = "3.0"
+dirs = "5.0"
+
+[dev-dependencies]
+tempfile = "3.8"
+serde_json = "1"
